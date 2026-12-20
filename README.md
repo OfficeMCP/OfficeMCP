@@ -31,7 +31,7 @@ Please keep it in mind, as OfficeMCP not limit the usage of python. epeciall the
 ## How to install OfficeMCP
 There are two ways or two modes to install OfficeMCP (They also can be used in the same time):
 
-### 1. Use OfficeMCP as stdio server: 
+### 1. Use OfficeMCP as studio server: 
 - One OfficeMCP server for one mcp client mode
 - Put following setting to MCP.json file for vscode or some proper place for other AI IDE:
 
